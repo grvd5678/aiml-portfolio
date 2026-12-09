@@ -813,8 +813,8 @@ function initTerminal() {
   - LinkedIn: https://www.linkedin.com/in/gourav-das-7a94a02b1/`,
 
     resume: () => {
-      window.location.href = 'assets/Gourav_Das_Resume_AIML.pdf';
-      return '[STATUS] Initiating PDF download of Gourav_Das_Resume_AIML.pdf...';
+      window.location.href = 'assets/Gourav_Das_Resume_PwC_AIML.pdf';
+      return '[STATUS] Initiating PDF download of Gourav_Das_Resume_PwC_AIML.pdf...';
     }
   };
 

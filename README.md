@@ -39,7 +39,7 @@ Then navigate to `http://localhost:3000`.
 - **Engineering Skill Matrix**: Categorized technical capabilities across GenAI, Applied ML, Backend/APIs, and AWS Cloud.
 - **Experience Timeline & Certifications**: Detailed breakdown of LearnDepth Academy internship, Tata Strive AWS training, NIELIT Big Data bootcamp, and MAKAUT degree.
 - **One-Click Actions**:
-  - Direct PDF Resume download (`assets/Gourav_Das_Resume_AIML.pdf`).
+  - Direct PDF Resume download (`assets/Gourav_Das_Resume_PwC_AIML.pdf`).
   - Copy email to clipboard with animated toast notification.
   - Direct mailto contact trigger.
 
@@ -65,7 +65,7 @@ Then navigate to `http://localhost:3000`.
 ai-ml portfolio/
 ├── assets/
 │   ├── profile.jpg                      # Headshot portrait
-│   └── Gourav_Das_Resume_AIML.pdf       # Downloadable resume
+│   └── Gourav_Das_Resume_PwC_AIML.pdf   # Downloadable resume
 ├── index.html                           # Main portfolio single-page application
 ├── style.css                            # Glassmorphism, animations, glow effects
 ├── script.js                            # Canvas animation, filtering, modal state
